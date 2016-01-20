@@ -1,5 +1,18 @@
 # 播放器调用说明
-## 通用设置
+## 通用设置  
+```
+ <object id="AcNewPlayer" width="100%" height="100%">
+ 	<param value="AcNewPlayer.swf" name="movie">
+ 	<param value="high" name="quality">
+	<param value="transparent" name="wmode">
+	<param value="#000000" name="bgColor">
+	<param value="sameDomain" name="allowScriptAccess">
+	<param value="false" name="allowFullScreen">
+	<param value="false" name="allowFullscreenInteractive">
+	<param value="autoPlay=true&vid=22222" name="flashvars">
+	<param value="all" name="AllowNetworking">
+ </object>
+```
 ### * 显示图像质量
 
 `<param value="high" name="quality">` 
@@ -18,7 +31,7 @@
 
 ### * 全屏授权
 
-`<param value="false" name="allowFulScreen">`
+`<param value="false" name="allowFullScreen">`
 
 值false(默认)禁止Flash桌面全屏
 
