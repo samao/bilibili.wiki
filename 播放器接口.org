@@ -1,4 +1,4 @@
-###播放器接口
+*** 播放器接口
 
 | 接口名称 | 参数 | 返回值 | 备注 |
 | getDuration | -- | Number | 获取视频时长 |
@@ -7,12 +7,30 @@
 | setVolume | Object | -- | 设置视频音量|
 | showRecommend | Object | -- | 显示推荐视频 |
 
-* play({action:"play"}),play({action:"pause"}),play({action:"jump,30"})
-* setVolume({volume:60})
-* showRecommend({isUped:1,isFavored:1})
+#+BEGIN_QUOTE
+play({action:"play"})；  
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+play({action:"pause"})；  
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+play({action:"jump,30"})  
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+setVolume({volume:60})  
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+showRecommend({isUped:1,isFavored:1})
+#+END_QUOTE
 
 
-###调用JS接口
+
+*** 调用JS接口
+
 | 接口名称 | 参数 | 返回值 | 备注 |
 | f.dramaChange | Boolean | -- | 弹幕开关统计 |
 | f.ready | -- | -- | 视频初始化完成通知 |
@@ -27,8 +45,22 @@
 | f.favor | -- | -- | 收藏 |
 | f.share | -- | -- | 分享 |  
 
-* f.showOnline({num:(online + "," + _totalCmt)})
-* f.webFullscreen({swit:1})
-* f.fullscreen({swit:1})
-* f.play({status:"lag"})
-* f.call({action:"login"}),f.call({action:"answer"})
+#+BEGIN_QUOTE
+f.showOnline({num:(online + "," + _totalCmt)})
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+f.webFullscreen({swit:1})
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+f.fullscreen({swit:1})
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+f.play({status:"lag"})
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+f.call({action:"login"}),f.call({action:"answer"})
+#+END_QUOTE
