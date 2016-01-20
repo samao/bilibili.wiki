@@ -54,6 +54,6 @@
 
 1. 值"none" ― SWF 文件可能不调用浏览器导航或浏览器交互 API，并且它无法使用任何 SWF 到 SWF 通信 API。
 
-### * 指定FLash背景颜色
+### * 指定Flash背景颜色
 
 `<param value="#000000" name="bgColor">`
